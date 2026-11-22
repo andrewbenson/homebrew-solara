@@ -1,6 +1,6 @@
 cask "solara" do
-  version "0.4.5"
-  sha256 "e41e6d98414b2e2a0b54c35b75688d24fe0a5f79320c43991afc94ab452def66"
+  version "0.4.6"
+  sha256 "88c3fc77ebd6cfce4e3545944e3c03a19932f2e04fdb481b5d17a9323d7e4083"
 
   url "https://github.com/andrewbenson/solara/releases/download/v#{version}/Solara-#{version}.dmg"
   name "Solara"
